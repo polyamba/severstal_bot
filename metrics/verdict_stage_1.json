@@ -1,0 +1,1236 @@
+[
+  {
+    "id": 1,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 2,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 3,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        700
+      ],
+      "rewritten_numbers": [
+        700
+      ]
+    },
+    "reason": "Полное совпадение чисел: [700]"
+  },
+  {
+    "id": 4,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 5,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 6,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 7,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 8,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 9,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 10,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 11,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 12,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 13,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        10,
+        18
+      ],
+      "rewritten_numbers": [
+        10,
+        18
+      ]
+    },
+    "reason": "Полное совпадение чисел: [10, 18]"
+  },
+  {
+    "id": 14,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 15,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 16,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 17,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 18,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 19,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 20,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 21,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 22,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 23,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 24,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        10,
+        12
+      ],
+      "rewritten_numbers": [
+        10,
+        12
+      ]
+    },
+    "reason": "Полное совпадение чисел: [10, 12]"
+  },
+  {
+    "id": 25,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 26,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 27,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 28,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 29,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 30,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        0.06,
+        0.3
+      ],
+      "rewritten_numbers": [
+        0.06,
+        0.3
+      ]
+    },
+    "reason": "Полное совпадение чисел: [0.06, 0.3]"
+  },
+  {
+    "id": 31,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 32,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 33,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 34,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 35,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 36,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 37,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 38,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        90
+      ],
+      "rewritten_numbers": [
+        90
+      ]
+    },
+    "reason": "Полное совпадение чисел: [90]"
+  },
+  {
+    "id": 39,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 40,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        30
+      ],
+      "rewritten_numbers": [
+        30
+      ]
+    },
+    "reason": "Полное совпадение чисел: [30]"
+  },
+  {
+    "id": 41,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        0.27
+      ],
+      "rewritten_numbers": [
+        0.27
+      ]
+    },
+    "reason": "Полное совпадение чисел: [0.27]"
+  },
+  {
+    "id": 42,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        650
+      ],
+      "rewritten_numbers": [
+        650
+      ]
+    },
+    "reason": "Полное совпадение чисел: [650]"
+  },
+  {
+    "id": 3,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 44,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 45,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        8
+      ],
+      "rewritten_numbers": [
+        8
+      ]
+    },
+    "reason": "Полное совпадение чисел: [8]"
+  },
+  {
+    "id": 46,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 47,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 48,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 49,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        400,
+        550
+      ],
+      "rewritten_numbers": [
+        400,
+        550
+      ]
+    },
+    "reason": "Полное совпадение чисел: [400, 550]"
+  },
+  {
+    "id": 50,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 51,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 52,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        50,
+        70
+      ],
+      "rewritten_numbers": [
+        50,
+        70
+      ]
+    },
+    "reason": "Полное совпадение чисел: [50, 70]"
+  },
+  {
+    "id": 53,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 54,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        0.003,
+        0.009
+      ],
+      "rewritten_numbers": [
+        0.003,
+        0.009
+      ]
+    },
+    "reason": "Полное совпадение чисел: [0.003, 0.009]"
+  },
+  {
+    "id": 55,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 56,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 57,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 58,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 59,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        1
+      ],
+      "rewritten_numbers": [
+        1
+      ]
+    },
+    "reason": "Полное совпадение чисел: [1]"
+  },
+  {
+    "id": 60,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 61,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        8
+      ],
+      "rewritten_numbers": [
+        8
+      ]
+    },
+    "reason": "Полное совпадение чисел: [8]"
+  },
+  {
+    "id": 62,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        50
+      ],
+      "rewritten_numbers": [
+        50
+      ]
+    },
+    "reason": "Полное совпадение чисел: [50]"
+  },
+  {
+    "id": 63,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        730,
+        850
+      ],
+      "rewritten_numbers": [
+        730,
+        850
+      ]
+    },
+    "reason": "Полное совпадение чисел: [730, 850]"
+  },
+  {
+    "id": 64,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 65,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        730,
+        850,
+        950
+      ],
+      "rewritten_numbers": [
+        730,
+        850,
+        950
+      ]
+    },
+    "reason": "Полное совпадение чисел: [730, 850, 950]"
+  },
+  {
+    "id": 66,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 67,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        0.6,
+        2
+      ],
+      "rewritten_numbers": [
+        0.6,
+        2
+      ]
+    },
+    "reason": "Полное совпадение чисел: [0.6, 2]"
+  },
+  {
+    "id": 68,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 69,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 70,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 71,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 72,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 73,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 74,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        0.5,
+        1.5,
+        5,
+        7,
+        15,
+        20
+      ],
+      "rewritten_numbers": [
+        0.5,
+        1.5,
+        5,
+        7,
+        15,
+        20
+      ]
+    },
+    "reason": "Полное совпадение чисел: [0.5, 1.5, 5, 7, 15, 20]"
+  },
+  {
+    "id": 75,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        12,
+        14
+      ],
+      "rewritten_numbers": [
+        12,
+        14
+      ]
+    },
+    "reason": "Полное совпадение чисел: [12, 14]"
+  },
+  {
+    "id": 76,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 77,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 78,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 79,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 80,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 81,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 82,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 83,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 84,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 85,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 86,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        1,
+        30,
+        70
+      ],
+      "rewritten_numbers": [
+        1,
+        30,
+        70
+      ]
+    },
+    "reason": "Полное совпадение чисел: [1, 30, 70]"
+  },
+  {
+    "id": 87,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 88,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 89,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 90,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 91,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 92,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 93,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        56,
+        8160
+      ],
+      "rewritten_numbers": [
+        56,
+        8160
+      ]
+    },
+    "reason": "Полное совпадение чисел: [56, 8160]"
+  },
+  {
+    "id": 94,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        56,
+        8160
+      ],
+      "rewritten_numbers": [
+        56,
+        8160
+      ]
+    },
+    "reason": "Полное совпадение чисел: [56, 8160]"
+  },
+  {
+    "id": 95,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 96,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        8
+      ],
+      "rewritten_numbers": [
+        8
+      ]
+    },
+    "reason": "Полное совпадение чисел: [8]"
+  },
+  {
+    "id": 97,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 98,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        800
+      ],
+      "rewritten_numbers": [
+        800
+      ]
+    },
+    "reason": "Полное совпадение чисел: [800]"
+  },
+  {
+    "id": 99,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 100,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        1350
+      ],
+      "rewritten_numbers": [
+        1350
+      ]
+    },
+    "reason": "Полное совпадение чисел: [1350]"
+  },
+  {
+    "id": 101,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 102,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 103,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 104,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 105,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 106,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 107,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 108,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 109,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 110,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 111,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 112,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 113,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 114,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 115,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 116,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 117,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 118,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 119,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [],
+      "rewritten_numbers": []
+    },
+    "reason": "Числа отсутствуют в обоих вариантах. Искажений нет."
+  },
+  {
+    "id": 120,
+    "verdict": "PASS",
+    "metrics": {
+      "original_numbers": [
+        6,
+        8,
+        100,
+        150
+      ],
+      "rewritten_numbers": [
+        6,
+        8,
+        100,
+        150
+      ]
+    },
+    "reason": "Полное совпадение чисел: [6, 8, 100, 150]"
+  }
+]
